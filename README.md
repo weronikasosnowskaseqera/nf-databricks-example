@@ -18,6 +18,6 @@ It prints the identity Databricks resolved (`SELECT current_user()`) and the row
 
 1. Add this repository as a pipeline.
 2. Use a Workload Identity credential with the service principal's application ID.
-3. Set `databricks_host` (without `https://`) and `databricks_warehouse`.
+3. Set `databricks_warehouse`. The workspace host comes from the Workload Identity credential.
 4. Paste [`pre-run.sh`](pre-run.sh) into **Advanced settings > Pre-run script**. It downloads the
    plugin build from this repo's `nf-databricks-0.2.0` release into the Nextflow plugins directory.
